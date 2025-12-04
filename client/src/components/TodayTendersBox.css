@@ -1,0 +1,106 @@
+.TodayTendersBox {
+  background: white;
+  border-radius: 12px;
+  padding: 1.5rem;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  margin-bottom: 1.5rem;
+}
+
+.TodayTendersBox-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 1rem;
+  margin-bottom: 1rem;
+  border-bottom: 2px solid #f0f0f0;
+  padding-bottom: 1rem;
+}
+
+.TodayTendersBox-header h2 {
+  margin: 0;
+  font-size: 1.25rem;
+  color: #333;
+}
+
+.TodayTendersBox-header p {
+  margin: 0.25rem 0 0;
+  font-size: 0.85rem;
+  color: #777;
+}
+
+.TodayTendersBox-date {
+  padding: 0.4rem 0.6rem;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  font-size: 0.9rem;
+}
+
+.TodayTendersBox-loading,
+.TodayTendersBox-error {
+  padding: 1rem 0;
+  font-size: 0.9rem;
+  color: #666;
+}
+
+.TodayTendersBox-error {
+  color: #d32f2f;
+}
+
+.TodayTendersBox-count {
+  display: flex;
+  align-items: baseline;
+  gap: 0.5rem;
+  margin-bottom: 1rem;
+}
+
+.TodayTendersBox-count-number {
+  font-size: 1.8rem;
+  font-weight: 700;
+  color: #667eea;
+}
+
+.TodayTendersBox-count-label {
+  font-size: 0.95rem;
+  color: #555;
+}
+
+.TodayTendersBox-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.TodayTendersBox-item {
+  border: 1px solid #e0e0e0;
+  border-radius: 8px;
+  padding: 0.75rem;
+}
+
+.TodayTendersBox-item-title {
+  font-size: 0.95rem;
+  font-weight: 600;
+  color: #333;
+  margin-bottom: 0.25rem;
+}
+
+.TodayTendersBox-item-org {
+  font-size: 0.85rem;
+  color: #777;
+  margin-bottom: 0.25rem;
+}
+
+.TodayTendersBox-item-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  font-size: 0.8rem;
+  color: #888;
+}
+
+.TodayTendersBox-more {
+  margin-top: 0.5rem;
+  font-size: 0.8rem;
+  color: #666;
+}
+
+

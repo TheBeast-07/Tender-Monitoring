@@ -1,0 +1,73 @@
+.Stats {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 1.5rem;
+  margin-bottom: 2rem;
+}
+
+.Stats-card {
+  background: white;
+  border-radius: 12px;
+  padding: 1.5rem;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.Stats-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+.Stats-card-action {
+  justify-content: center;
+  align-items: center;
+}
+
+.Stats-scrape-button {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+  border: none;
+  padding: 0.75rem 1.5rem;
+  border-radius: 8px;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: transform 0.2s, box-shadow 0.2s;
+  width: 100%;
+}
+
+.Stats-scrape-button:hover:not(:disabled) {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(102, 126, 234, 0.4);
+}
+
+.Stats-scrape-button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.Stats-icon {
+  font-size: 2.5rem;
+  line-height: 1;
+}
+
+.Stats-content {
+  flex: 1;
+}
+
+.Stats-value {
+  font-size: 2rem;
+  font-weight: bold;
+  color: #667eea;
+  line-height: 1.2;
+}
+
+.Stats-label {
+  font-size: 0.9rem;
+  color: #666;
+  margin-top: 0.25rem;
+}
+

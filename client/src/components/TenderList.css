@@ -1,0 +1,250 @@
+.TenderList {
+  background: white;
+  border-radius: 12px;
+  padding: 1.5rem;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.TenderList-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1.5rem;
+  padding-bottom: 1rem;
+  border-bottom: 2px solid #f0f0f0;
+}
+
+.TenderList-header-right {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  flex-wrap: wrap;
+}
+
+.TenderList-total-records {
+  font-weight: 600;
+  color: #333;
+  font-size: 0.95rem;
+}
+
+.TenderList-page-info {
+  font-size: 0.85rem;
+  color: #666;
+}
+
+.TenderList-header h2 {
+  font-size: 1.5rem;
+  color: #333;
+}
+
+.refresh-button,
+.retry-button {
+  background: #667eea;
+  color: white;
+  border: none;
+  padding: 0.5rem 1rem;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 0.9rem;
+  transition: background 0.2s;
+}
+
+.refresh-button:hover:not(:disabled),
+.retry-button:hover {
+  background: #5568d3;
+}
+
+.refresh-button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.TenderList-loading,
+.TenderList-error,
+.TenderList-empty {
+  text-align: center;
+  padding: 3rem;
+  color: #666;
+}
+
+.TenderList-error {
+  color: #d32f2f;
+}
+
+.TenderList-table-container {
+  overflow-x: auto;
+  margin-bottom: 1rem;
+}
+
+.TenderList-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.9rem;
+}
+
+.TenderList-table thead {
+  background-color: #f5f5f5;
+  border-bottom: 2px solid #ddd;
+}
+
+.TenderList-table th {
+  padding: 0.75rem;
+  text-align: left;
+  font-weight: 600;
+  color: #333;
+  border-right: 1px solid #ddd;
+  white-space: nowrap;
+}
+
+.TenderList-table th:last-child {
+  border-right: none;
+}
+
+.TenderList-table tbody tr {
+  border-bottom: 1px solid #e0e0e0;
+  transition: background-color 0.2s;
+}
+
+.TenderList-table tbody tr:hover {
+  background-color: #f9f9f9;
+}
+
+.TenderList-table td {
+  padding: 0.75rem;
+  vertical-align: top;
+  border-right: 1px solid #e0e0e0;
+}
+
+.TenderList-table td:last-child {
+  border-right: none;
+}
+
+.TenderList-srno {
+  text-align: center;
+  font-weight: 500;
+  color: #666;
+  width: 60px;
+}
+
+.TenderList-tenderno {
+  min-width: 150px;
+}
+
+.TenderList-tender-link {
+  color: #667eea;
+  text-decoration: none;
+  font-weight: 500;
+  display: block;
+  margin-bottom: 0.25rem;
+}
+
+.TenderList-tender-link:hover {
+  text-decoration: underline;
+  color: #5568d3;
+}
+
+.TenderList-view-invoice {
+  background: #667eea;
+  color: white;
+  border: none;
+  padding: 0.25rem 0.5rem;
+  border-radius: 4px;
+  font-size: 0.75rem;
+  cursor: pointer;
+  margin-top: 0.25rem;
+  transition: background 0.2s;
+}
+
+.TenderList-view-invoice:hover {
+  background: #5568d3;
+}
+
+.TenderList-details {
+  min-width: 300px;
+  max-width: 400px;
+}
+
+.TenderList-org {
+  font-weight: 600;
+  color: #333;
+  margin-bottom: 0.25rem;
+}
+
+.TenderList-location {
+  color: #666;
+  font-size: 0.85rem;
+  margin-bottom: 0.25rem;
+}
+
+.TenderList-description {
+  color: #555;
+  font-size: 0.85rem;
+  line-height: 1.4;
+}
+
+.TenderList-downloads {
+  text-align: center;
+  width: 80px;
+}
+
+.TenderList-download-icon {
+  font-size: 1.2rem;
+  text-decoration: none;
+  display: inline-block;
+  transition: transform 0.2s;
+}
+
+.TenderList-download-icon:hover {
+  transform: scale(1.2);
+}
+
+.TenderList-date {
+  white-space: nowrap;
+  min-width: 120px;
+  color: #555;
+}
+
+.TenderList-date-na {
+  color: #999;
+  font-style: italic;
+}
+
+.TenderList-pagination {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 1rem;
+  margin-top: 1.5rem;
+  padding-top: 1rem;
+  border-top: 1px solid #f0f0f0;
+}
+
+.page-button {
+  background: #667eea;
+  color: white;
+  border: none;
+  padding: 0.4rem 0.9rem;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 0.85rem;
+  display: flex;
+  align-items: center;
+  gap: 0.25rem;
+  transition: background 0.2s;
+}
+
+.page-button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.page-button:hover:not(:disabled) {
+  background: #5568d3;
+}
+
+.page-info {
+  font-size: 0.9rem;
+  color: #555;
+}
+
+
